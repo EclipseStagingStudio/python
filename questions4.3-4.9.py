@@ -1,6 +1,6 @@
-# for numbers in range(1,1000001):
+# for numbers in range(1,1000001): # множество значений 
 #     print(numbers)
-# digits  = list(range(1 ,1000001))
+# digits  = list(range(1 ,1000001)) # превратили его в список 
 # print(min(digits))
 # print(max(digits))
 # print(sum(digits))

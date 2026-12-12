@@ -14,4 +14,4 @@ print(f'My friend love: {", ".join(friend_pizzas)}')
 for friend in friend_pizzas:
     print(f'My favoritos: {friend}')
 for my in pizzas:
-    print(f'My favorite: {my}')
+    print(f'My favorite: {my}') 
